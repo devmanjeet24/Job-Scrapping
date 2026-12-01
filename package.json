@@ -1,0 +1,14 @@
+{
+  "name": "job-scraper",
+  "version": "1.0.0",
+  "description": "Standalone polite job scraper, smart resume matcher, and SQLite dashboard.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node dist/cli.mjs start",
+    "scrape": "node dist/cli.mjs scrape --pass",
+    "report": "node dist/cli.mjs report"
+  }
+}
